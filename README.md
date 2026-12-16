@@ -43,7 +43,7 @@ referral parameters. For AI tools, `url` points to the TAAFT page and
 `website_url` points to the external website through TAAFT's redirect.
 
 The public endpoint limits each IP to **30 requests per minute** and
-**1,000 requests per UTC day**. Exceeding either limit returns HTTP `429` with
+**100 requests per UTC day**. Exceeding either limit returns HTTP `429` with
 `Retry-After` in seconds. Clients sharing an outbound IP share these limits.
 
 ## Install
